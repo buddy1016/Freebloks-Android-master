@@ -1,0 +1,15 @@
+*~
+/bin
+/gen
+/obj
+/stuff/video/
+/stuff/screenshots/
+.DS_Store
+.gradle/
+.idea/
+*.iml
+build/
+.externalNativeBuild/
+.cxx/
+local.properties
+.kotlin/

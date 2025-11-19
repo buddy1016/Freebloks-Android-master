@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="play_again">Neue Runde</string>
+    <string name="new_game">Neues Spiel</string>
+    <string name="resume_game">Fortsetzen</string>
+    <string name="host_game">Erstellen</string>
+    <string name="multiplayer">Mehrspieler</string>
+    <string name="join_multiplayer_game">Netzwerk Spiel beitreten</string>
+    <string name="settings">Einstellungen</string>
+    <string name="hint">Hinweis</string>
+    <string name="undo">Rückgängig</string>
+    <string name="main_menu">Hauptmenü</string>
+    <string name="about">Über</string>
+    <string name="about_freebloks">Über Freebloks&#8230;</string>
+    <string name="special_thanks_to">Besonderer Dank an</string>
+    <string name="connecting_to_server">Mit Server verbinden&#8230;</string>
+    <string name="connection_refused">Verbindung abgelehnt</string>
+    <string name="could_not_restore_game">Letztes Spiel konnte nicht fortgesetzt werden</string>
+    <string name="do_you_want_to_leave_current_game">Aktuelles Spiel abbrechen?</string>
+    <string name="disconnect_error">Verbindung getrennt: %1$s. Du bist jetzt offline.</string>
+    <string name="server_address_hint">Server Name oder Adresse</string>
+    <string name="internet">Internet</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="wireless_lan">Wireless LAN</string>
+    <string name="bluetooth_disabled_message">Bluetooth ausgeschaltet oder kein Gerät gepaart</string>
+    <string name="multiple_players">Mehrere Spieler</string>
+
+    <string name="sound_on">Töne an</string>
+    <string name="sound_off">Töne aus</string>
+    <string name="waiting_for_color">Warte auf %1$s</string>
+    <string name="color_is_out_of_moves">%1$s hat keine Züge mehr</string>
+    <plurals name="player_status_moves">
+        <item quantity="one">%1$d Zug</item>
+        <item quantity="other">%1$d Züge</item>
+    </plurals>
+    <string name="touch_to_skip">Intro überspringen</string>
+    <string name="no_player">Kein Spieler</string>
+    <string name="not_connected">Nicht verbunden</string>
+    <string name="your_turn">Du bist dran, %1$s!</string>
+    <string name="difficulty">Schwierigkeitsgrad</string>
+    <string name="start">Start</string>
+    <string name="custom_game">Benutzerdefiniertes Spiel</string>
+
+    <string name="statistics">Statistiken</string>
+    <string name="prefs_clear_statistics">Zurücksetzen</string>
+    <string name="prefs_clear_statistics_long">Alle Statistiken zurücksetzen</string>
+
+    <string name="statistics_label_games_played">Spiele</string>
+    <string name="statistics_label_good_games">Gut (+15)</string>
+    <string name="statistics_label_perfect_games">Perfekt (+20)</string>
+    <string name="statistics_label_1st">Erster</string>
+    <string name="statistics_label_2nd">Zweiter</string>
+    <string name="statistics_label_3rd">Dritter</string>
+    <string name="statistics_label_4th">Vierter</string>
+    <string name="statistics_label_stones_used">Verwendete Steine</string>
+    <string name="statistics_label_points_total">Punkte</string>
+
+    <plurals name="games">
+        <item quantity="one">%1$d Spiel</item>
+        <item quantity="other">%1$d Spiele</item>
+    </plurals>
+
+
+    <string name="google_play_games">Google Play Games</string>
+    <string name="google_play_games_signin">Anmelden</string>
+    <string name="google_play_games_signin_long">Bei Google Play Games anmelden</string>
+    <string name="google_play_games_signout">Abmelden</string>
+    <string name="google_play_games_signout_long">Als %1$s angemeldet</string>
+    <string name="google_play_games_leaderboard">Bestenliste</string>
+    <string name="google_play_games_leaderboard_long">Zeige globale Bestenliste an</string>
+    <string name="google_play_games_achievements">Erfolge</string>
+    <string name="google_play_games_achievements_long">Zeige erspielte Erfolge an</string>
+    <string name="google_play_games_signin_failed">Anmelden fehlgeschlagen. Bitte überprüfe deine Internetverbindung und versuche es erneut.</string>
+
+    <string name="waiting_for_players">Warte auf Spieler</string>
+    <plurals name="connected_clients">
+        <item quantity="one">%1$d Spieler</item>
+        <item quantity="other">%1$d Spieler</item>
+    </plurals>
+    <string name="chat">Chat</string>
+    <string name="join_player_name">Name:</string>
+    <string name="player_name_hint">Spieler Name</string>
+    <string name="client_d">Spieler %1$d</string>
+    <string name="player_joined_color">%1$s spielt %2$s</string>
+    <string name="player_left_color">%1$s (%2$s) hat das Spiel verlassen</string>
+    <string name="lobby_message_hint">Nachricht</string>
+    <string name="message_notification_title">Nachricht von %1$s</string>
+
+    <string name="rate_now">Ja</string>
+    <string name="rate_later">Später</string>
+    <string name="rate_never">Nein</string>
+    <string name="rate_freebloks_title">Freebloks bewerten</string>
+    <string name="rate_freebloks_text">Wenn dir Freebloks gefällt, magst du eine Bewertung abgeben?</string>
+    <string name="rate_freebloks_support_link">Mir einen Kaffee spendieren?</string>
+
+    <plurals name="number_of_stones_left">
+        <item quantity="one">%1$d Stein übrig</item>
+        <item quantity="other">%1$d Steine übrig</item>
+    </plurals>
+    <plurals name="number_of_points">
+        <item quantity="one">%1$d Punkt</item>
+        <item quantity="other">%1$d Punkte</item>
+    </plurals>
+    <string-array name="places">
+        <item>Erster Platz</item>
+        <item>Zweiter Platz</item>
+        <item>Dritter Platz</item>
+        <item>Vierter Platz</item>
+    </string-array>
+    <string name="game_finished">Spiel vorbei</string>
+
+    <string name="random_color">Zufällig</string>
+    <string name="white">Weiß</string>
+    <string name="blue">Blau</string>
+    <string name="yellow">Gelb</string>
+    <string name="red">Rot</string>
+    <string name="green">Grün</string>
+    <string name="orange">Orange</string>
+    <string name="purple">Lila</string>
+
+    <string-array name="difficulties">
+        <item>sehr schwer</item>
+        <item>schwer</item>
+        <item>mittel</item>
+        <item>einfach</item>
+        <item>sehr einfach</item>
+    </string-array>
+    <string-array name="game_modes">
+        <item>2 Spieler, 2 Farben</item>
+        <item>2 Spieler, 4 Farben</item>
+        <item>Blokus Classic</item>
+        <item>Blokus Duo</item>
+        <item>Blokus Junior</item>
+    </string-array>
+    <string-array name="game_field_sizes">
+        <item>13x13</item>
+        <item>14x14</item>
+        <item>15x15</item>
+        <item>17x17</item>
+        <item>20x20</item>
+        <item>23x23</item>
+    </string-array>
+
+    <string name="support_skip">Vielleicht später</string>
+    <string name="support_title">Spendiere mir einen Kaffee</string>
+    <string name="support_text_line1">Freebloks ist freie Software. Du kannst sie verwenden und verändern wie du möchtest, völlig umsonst!</string>
+    <string name="support_text_line2">Aber auch gratis Software hat einen Wert! Deshalb kannst du selber entscheiden, wie du die Entwickler bei ihrer Arbeit unterstützen möchtest.</string>
+    <string name="support_text_short">Möchtest du die Entwicklung des Spiels unterstützen?</string>
+
+    <string name="advanced">Erweitert</string>
+
+    <string name="action_continue">Fortsetzen</string>
+    <string name="disconnect">Trennen</string>
+
+    <string name="prefs_interface">Oberfläche</string>
+    <string name="prefs_display">Anzeige</string>
+    <string name="prefs_misc">Verschiedenes</string>
+    <string name="prefs_sounds_long">Töne abspielen, wenn Steine gelegt werden</string>
+    <string name="prefs_sounds">Töne</string>
+    <string name="prefs_vibrate_long">Vibrieren, wenn Steine gelegt wird</string>
+    <string name="prefs_vibrate">Vibrationen</string>
+    <string name="prefs_notifications_long">Benachrichtigungen im Mehrspielermodus anzeigen</string>
+    <string name="prefs_notifications">Benachrichtigungen</string>
+    <string name="prefs_snap_to_corners_long">Steine an gültigen Positionen einrasten lassen</string>
+    <string name="prefs_snap_to_corners">Einrasthilfe</string>
+    <string name="prefs_show_corners_long">Verfügbare Ecken eigener Steine hervorheben</string>
+    <string name="prefs_show_corners">Ecken hervorheben</string>
+    <string name="prefs_show_opponents_long">Steine der Gegenspieler zeigen, wenn am Zug</string>
+    <string name="prefs_show_opponents">Gegner zeigen</string>
+    <string name="prefs_show_animations">Animationen</string>
+    <string-array name="prefs_animations_labels">
+        <item>Aus</item>
+        <item>Reduziert (30 fps)</item>
+        <item>Voll (60 fps)</item>
+    </string-array> 
+    <string name="prefs_skip_intro_long">Intro beim Start nicht zeigen</string>
+    <string name="prefs_skip_intro">Intro überspringen</string>
+    <string name="prefs_auto_resume_long">Beim Start letztes Spiel fortsetzen</string>
+    <string name="prefs_auto_resume">Auto-Fortsetzen</string>
+    <string name="prefs_rules_long">Zeige die Spielregeln </string>
+    <string name="prefs_rules">Spielregeln&#8230;</string>
+    <string name="prefs_rate_review_long">Bitte bewerte oder hinterlasse einen Kommentar</string>
+    <string name="prefs_rate_review">Freebloks in %1$s&#8230;</string>
+    <string name="prefs_support_long">Unterstütze die Entwicklung durch eine freiwillige Spende</string>
+    <string name="prefs_support">Kaffee&#8230;</string>
+    <string name="prefs_player_name">Spielername</string>
+    <string name="prefs_player_name_default">[nicht gesetzt]</string>
+    <string name="prefs_background_theme">Hintergrundfarbe</string>
+    <string name="prefs_board_theme">Brettfarbe</string>
+    <string name="prefs_statistics">Statistiken</string>
+    <string name="prefs_statistics_long">Spielstatistiken zeigen</string>
+
+    <string name="rules_title">Blokus Spielregeln</string>
+    <string name="rules_youtube">HowTo Video anzeigen</string>
+    <string name="rules_how_to_play">Bedienung</string>
+    <string name="rules_how_to_play_1">Durchsuche mit dem Finger die Liste der verfügbaren Steine und ziehe einen Stein auf das Spielbrett.</string>
+    <string name="rules_how_to_play_2">Der Stein kann auf dem Spielfeld mit den 4 \"Griffen\" bewegt, gedreht und gespiegelt werden. Gültige Positionen werden grün hervorgehoben. Tippe auf den Stein, um ihn abzulegen.</string>
+    <string name="rules_blokus_classic">Blokus Classic</string>
+    <string name="rules_classic_1">Jeder Spieler started mit 21 Spielsteinen in seiner Farbe. Der Reihe nach versucht jeder Spieler einen seiner Steine auf das Spielfeld abzulegen. Der Spieler mit den meisten bedeckten Spielfeldern auf dem Brett gewinnt.</string>
+    <string name="rules_classic_2">Jeder Spieler beginnt in seiner Ecke des Spielfeldes.</string>
+    <string name="rules_classic_3">Jeder neue Spielstein muss so gelegt werden, dass er mindestens eine Ecke mit einem vorherigen Stein gemein hat, aber nie eine Kante. Es ist erlaubt, Kanten mit Spielsteinen einer anderen Farbe gemein zu haben.</string>
+    <string name="rules_classic_4">Wenn ein Spieler nicht mehr legen kann, scheidet er aus. Das Spiel geht wie bisher weiter, bis keiner mehr legen kann.</string>
+    <string name="rules_variants">Zwei Spieler Varianten</string>
+    <string name="rules_variants_1">Zwei Spieler spielen entweder mit je zwei Farben, oder indem zwei Farben aus dem Spiel gelassen werden.</string>
+    <string name="rules_scoring">Punktezählung</string>
+    <string name="rules_scoring_1">Am Ende werden alle einzelnen Quadrate, die von einem Spieler auf dem Brett belegt werden, zusammen gezählt (z.B. ein 5-er Stein zählt 5 Punkte). Wenn ein Spieler alle seine Steine gelegt hat, bekommt er +20 Punkte, wenn sein letzter Stein der \"Einer\" war, ansonsten +15 Punkte.</string>
+    <string name="rules_scoring_2">Die maximale Punktezahl is somit 89+20=109. Der Spieler mit den meisten Punkten gewinnt.</string>
+
+    <string name="rules_duo_1">Blokus Duo ist eine zwei Spieler Version, die auf einem kleineren Brett gespielt wird. Die beiden Startpositionen befinden sich näher der Mitte des Bretts.</string>
+    <string name="rules_junior_1">Blokus Junior ist an jüngere Kinder gerichtet. Wie Blokus Duo ist es eine zwei Spieler Variante auf einem 14x14 Spielbrett, aber nur eine Untermenge der Spielsteine wird verwendet, die eine einfachere Form besitzen. Jeder Spieler erhält zwei der insgesamt 12 verschiedenen Spielsteine. </string>
+    <string name="quantities">Steinanzahl</string>
+    <string name="monomino">Monominos</string>
+    <string name="domino">Dominos</string>
+    <string name="tromino">Trominos</string>
+    <string name="tetromino">Tetrominos</string>
+    <string name="pentomino">Pentominos</string>
+    <string name="support_thank_you">Danke für deine Hilfe!</string>
+</resources>
+

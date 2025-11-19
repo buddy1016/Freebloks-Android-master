@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="play_again">Novo Jogo</string>
+    <string name="new_game">Novo Jogo</string>
+    <string name="resume_game">Continuar</string>
+    <string name="host_game">Host</string>
+    <string name="settings">Configurações</string>
+    <string name="hint">Dica</string>
+    <string name="undo">Desfazer</string>
+    <string name="main_menu">Menu Principal</string>
+    <string name="about">Sobre</string>
+    <string name="about_freebloks">Sobre o Freebloks&#8230;</string>
+    <string name="special_thanks_to">Agradecimentos especiais a</string>
+    <string name="connecting_to_server">Conectando ao servidor&#8230;</string>
+    <string name="connection_refused">Conexão recusada</string>
+    <string name="could_not_restore_game">Impossível restaurar o jogo</string>
+    <string name="do_you_want_to_leave_current_game">Tem certeza de que deseja cancelar o jogo atual?</string>
+    <string name="disconnect_error">Conexão fechada: %1$s. Agora você está offline.</string>
+
+    <string name="waiting_for_color">Esperando por %1$s</string>
+    <string name="color_is_out_of_moves">%1$s está sem movimentos</string>
+    <plurals name="player_status_moves">
+        <item quantity="one">%1$d movimento</item>
+        <item quantity="other">%1$d movimentos</item>
+    </plurals>
+    <string name="touch_to_skip">toque para pular</string>
+    <string name="no_player">sem jogadores</string>
+    <string name="not_connected">não conectado</string>
+    <string name="your_turn">É a sua vez, %1$s!</string>
+    <string name="difficulty">Dificuldade</string>
+    <string name="start">Iniciar</string>
+    <string name="custom_game">Jogo Personalizado</string>
+    <string name="sound_on">Som Ligado</string>
+    <string name="sound_off">Som Desligado</string>
+
+    <string name="statistics">Estatísticas</string>
+    <string name="prefs_clear_statistics">Restaurar Tudo</string>
+
+    <string name="statistics_label_games_played">Partidas jogadas</string>
+    <string name="statistics_label_good_games">Boas partidas (+15)</string>
+    <string name="statistics_label_perfect_games">Partidas perfeitas (+20)</string>
+    <string name="statistics_label_1st">1o lugar</string>
+    <string name="statistics_label_2nd">2o lugar</string>
+    <string name="statistics_label_3rd">3o lugar</string>
+    <string name="statistics_label_4th">4o lugar</string>
+    <string name="statistics_label_stones_used">Pedras usadas</string>
+    <string name="statistics_label_points_total">Total de Pontos</string>
+
+    <string name="google_play_games">Google Play Games</string>
+    <string name="google_play_games_signin">Entrar</string>
+    <string name="google_play_games_signin_long">Entrar com Google Play Games</string>
+    <string name="google_play_games_signout">Sair</string>
+    <string name="google_play_games_signout_long">Entrou com Google+ como %1$s</string>
+    <string name="google_play_games_leaderboard">Classificação</string>
+    <string name="google_play_games_leaderboard_long">Mostrar pontos das pessoas nos seus círculos</string>
+    <string name="google_play_games_achievements">Conquistas</string>
+    <string name="google_play_games_achievements_long">Mostrar conquistas obtidas</string>
+
+    <string name="waiting_for_players">Esperando por jogadores</string>
+    <plurals name="connected_clients">
+        <item quantity="one">%1$d cliente</item>
+        <item quantity="other">%1$d clientes</item>
+    </plurals>
+    <string name="chat">Chat</string>
+    <string name="join_player_name">Seu nome:</string>
+    <string name="player_name_hint">Seu nome</string>
+    <string name="client_d">Jogador %1$d</string>
+    <string name="player_joined_color">%1$s está jogando %2$s</string>
+    <string name="player_left_color">%1$s (%2$s) saiu</string>
+    <string name="lobby_message_hint">Digitar mensagem</string>
+
+    <string name="rate_now">Sim</string>
+    <string name="rate_later">Mais tarde</string>
+    <string name="rate_never">Não</string>
+    <string name="rate_freebloks_title">Avaliar Freebloks</string>
+    <string name="rate_freebloks_text">Se você gostou do Freebloks, gostaria de levar um minuto para avaliá-lo?</string>
+    <string name="rate_freebloks_support_link">Por favor, apoie o Freebloks</string>
+
+
+    <plurals name="number_of_stones_left">
+        <item quantity="one">%1$d pedra restante</item>
+        <item quantity="other">%1$d pedras restantes</item>
+    </plurals>
+    <plurals name="number_of_points">
+        <item quantity="one">%1$d ponto</item>
+        <item quantity="other">%1$d pontos</item>
+    </plurals>
+    <string-array name="places">
+        <item>1o lugar</item>
+        <item>2o lugar</item>
+        <item>3o lugar</item>
+        <item>4o lugar</item>
+    </string-array>
+    <string name="game_finished">O jogo terminou</string>
+    <string name="random_color">Cor aleatória</string>
+    <string name="white">Branco</string>
+    <string name="blue">Azul</string>
+    <string name="yellow">Amarelo</string>
+    <string name="red">Vermelho</string>
+    <string name="green">Verde</string>
+    <string name="orange">Laranja</string>
+    <string name="purple">Violeta</string>
+    <string-array name="difficulties">
+        <item>impossível</item>
+        <item>difícil</item>
+        <item>normal</item>
+        <item>fácil</item>
+        <item>muito fácil</item>
+    </string-array>
+    <string-array name="game_modes">
+        <item>2 Jogadores, 2 Cores</item>
+        <item>2 Jogadores, 4 Cores</item>
+        <item>Blokus Classic</item>
+        <item>Blokus Duo</item>
+        <item>Blokus Júnior</item>
+    </string-array>
+    <string-array name="game_field_sizes">
+        <item>13x13</item>
+        <item>14x14</item>
+        <item>15x15</item>
+        <item>17x17</item>
+        <item>20x20</item>
+        <item>23x23</item>
+    </string-array>
+
+    <string name="support_title">Apoie os desenvolvedores</string>
+    <string name="support_text_line1">O Freebloks é um software livre. Você pode usá-lo e modificá-lo livre de custos!</string>
+    <string name="support_text_line2">Mas não significa que não tenha valor. Por isso você pode decidir quanto o jogo vale para você e apoiar o desenvolvimento de software livre.</string>
+    <string name="support_text_short">Você apoiaria o desenvolvimento com uma doação de sua escolha?</string>
+
+    <string name="action_continue">Continuar</string>
+    <string name="disconnect">Desconectar</string>
+    
+    <string name="prefs_interface">Interface</string>
+    <string name="prefs_display">Exibição</string>
+    <string name="prefs_misc">Configurações Gerais</string>
+    <string name="prefs_sounds_long">Tocar efeitos sonoros</string>
+    <string name="prefs_sounds">Sons</string>
+    <string name="prefs_vibrate_long">Vibrar ao mover pedras</string>
+    <string name="prefs_vibrate">Vibrar</string>
+    <string name="prefs_notifications_long">Mostar notificações em partidas com mais de 1 jogador</string>
+    <string name="prefs_notifications">Notificações</string>
+    <string name="prefs_snap_to_corners_long">Ajudar alinhando peças em posições válidas próximas</string>
+    <string name="prefs_snap_to_corners">Alinhar aos cantos</string>
+    <string name="prefs_show_corners_long">Mostar cantos possíveis de suas pedras</string>
+    <string name="prefs_show_corners">Cantos</string>
+    <string name="prefs_show_opponents_long">Mostrar pedras do oponente</string>
+    <string name="prefs_show_opponents">Oponentes</string>
+    <string name="prefs_show_animations">Animações</string>
+    
+    <string-array name="prefs_animations_labels">
+        <item>Desligado</item>
+        <item>Reduzido (30 fps)</item>
+        <item>Completo (60 fps)</item>
+    </string-array> 
+    <string-array name="prefs_animations_values" translatable="false" >
+        <item>2</item>
+        <item>1</item>
+        <item>0</item>
+    </string-array> 
+    
+    <string name="prefs_skip_intro_long">Pular animação de introdução do app</string>
+    <string name="prefs_skip_intro">Pular introdução</string>
+    <string name="prefs_auto_resume_long">Continuar automaticamente a última partida</string>
+    <string name="prefs_auto_resume">Auto-continuar</string>
+    <string name="prefs_rate_review_long">Por favor, avalie o app ou deixe um comentário</string>
+    <string name="prefs_rate_review">Freebloks em %1$s&#8230;</string>
+    <string name="prefs_support_long">Por favor, apoie o desenvolvimento do app com uma doação</string>
+    <string name="prefs_support">Café&#8230;</string>
+    <string name="prefs_player_name">Nome do Jogador</string>
+    <string name="prefs_player_name_default">[padrao]</string>
+    <string name="prefs_background_theme">Fundo</string>
+    <string name="prefs_statistics">Estatísticas</string>
+    <string name="prefs_statistics_long">Mostrar estatísticas de partida</string>
+    <string name="multiplayer">Multijogador</string>
+    <string name="join_multiplayer_game">Junte-se ao jogo multijogador</string>
+    <string name="server_address_hint">Nome ou endereço do servidor</string>
+    <string name="internet">Internet</string>
+    <string name="wireless_lan">Wifi</string>
+    <string name="bluetooth">Bluetooth</string>
+    <string name="bluetooth_disabled_message">Bluetooth está desligado ou nenhum dispositivo pareado</string>
+    <string name="multiple_players">Vários jogadores</string>
+    <string name="message_notification_title">Mensagem do %1$s</string>
+    <string name="support_skip">Mais tarde</string>
+    <string name="support_thank_you">Obrigado por tornar o Freebloks melhor!</string>
+    <string name="advanced">Avançado</string>
+    <string name="prefs_rules">Mostrar regras&#8230;</string>
+    <string name="prefs_rules_long">Mostra as regras do jogo</string>
+</resources>
